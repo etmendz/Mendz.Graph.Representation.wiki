@@ -5,4 +5,4 @@ Date | Description
 ---- | -----------
 11/7/2017 | Released v1.0.0.
 ## Download
-[NuGet package](https://github.com/etmendz/Mendz.Graph.Representation/wiki)
+[NuGet package](https://www.nuget.org/packages/Mendz.Graph.Representation/)

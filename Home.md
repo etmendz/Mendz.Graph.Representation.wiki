@@ -50,8 +50,14 @@ foreach (var id in adjacencyList.List.Keys
     Console.WriteLine(id.ToString());
 }
 ```
+To get an "incidence list", which lists the edges incident to the vertex v -- by "incident" it means that the edge has the vertex v as one of the endpoints:
+```C#
+foreach (var edge in adjacencyList.List[vertexID].Values)
+{
+    Console.WriteLine(edge.Name);
+}
+```
 DFS (depth-first search) with an adjacency list can look like the following:
-
 ```C#
 HashSet<Edge> subgraph = new HashSet<Edge>();
 traversed = new HashSet<int>();

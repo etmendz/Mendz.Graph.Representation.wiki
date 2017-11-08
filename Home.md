@@ -36,14 +36,16 @@ adjacencyList.Fill();
 ```
 To find vertices with neighbors: 
 ```C#
-foreach (var id in adjacencyList.List.Keys.Where((key) => adjacencyList.List[key].Count > 0))
+foreach (var id in adjacencyList.List.Keys
+    .Where((key) => adjacencyList.List[key].Count > 0))
 {
     Console.WriteLine(id.ToString());
 }
 ```
 To find vertices with no neighbor:
 ```C#
-foreach (var id in adjacencyList.List.Keys.Where((key) => adjacencyList.List[key].Count == 0))
+foreach (var id in adjacencyList.List.Keys
+    .Where((key) => adjacencyList.List[key].Count == 0))
 {
     Console.WriteLine(id.ToString());
 }

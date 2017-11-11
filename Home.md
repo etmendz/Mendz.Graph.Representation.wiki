@@ -1,5 +1,5 @@
 # Welcome to the Mendz.Graph.Representation wiki!
-Provides a library of classes and types to represent Graph Theory graphs as list and/or matrix.
+Provides a library of classes and types to represent Graph Theory graphs as list and/or matrix. Mendz.Graph.Representation uses [Mendz.Graph](https://www.nuget.org/packages/Mendz.Graph/) and [Mendz.Matrix](https://www.nuget.org/packages/Mendz.Matrix/). 
 ## Announcements
 Date | Description
 ---- | -----------
